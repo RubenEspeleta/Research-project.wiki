@@ -5,7 +5,7 @@ The project was developed in the context of the Master 1 Applied Mechanics resea
 
 * [Experiments](https://github.com/RubenEspeleta/Research-project/wiki/Experiments)
 
-
+The experiments carried out are proposed in the context of the [CalvingMIP intercomparison project](https://github.com/JRowanJordan/CalvingMIP/wiki), where the goal will be to evaluate the position of the grounding line after the steady state of the simulations is reached, along different profiles proposed. 
 
 
 
